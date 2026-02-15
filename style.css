@@ -1,0 +1,119 @@
+body {
+    background-color: #0b1120;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: 60%;
+    margin: 60px auto;
+}
+
+/* Header with pfp img */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+}
+
+.header-text h1 {
+    margin-bottom: 6px;
+    color: #f9fafb;
+}
+
+.tagline {
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+/* Gradient line */
+.gradient-line {
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    border-radius: 2px;
+}
+
+/* Cards */
+.card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 0 18px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+/* Hover for cards */
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* Skills badges */
+.skills span {
+    display: inline-block;
+    background: #1f2937;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin: 6px 6px 0 0;
+    transition: 0.3s;
+}
+
+.skills span i {
+    margin-right: 6px;
+}
+
+.skills span:hover {
+    background: #374151;
+}
+
+/* Links buttons */
+.links a {
+    display: inline-block;
+    margin-right: 12px;
+    margin-top: 6px;
+    padding: 8px 16px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.links a i {
+    margin-right: 6px;
+}
+
+.links a:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Responsiveity for mobile */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: 30px auto;
+    }
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-pic {
+        margin-bottom: 10px;
+    }
+    .links a {
+        display: block;
+    }
+}
