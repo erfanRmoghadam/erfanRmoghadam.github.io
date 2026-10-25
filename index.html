@@ -2,63 +2,135 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Erfan Ramezani Moghadam: backend developer and Computer Engineering student at the University of Tehran.">
     <title>Erfan Ramezani Moghadam</title>
     <link rel="stylesheet" href="style.css">
-    <!-- for managing icons -->
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-
-<div class="container">
-
-    <!-- Header with the pfp img -->
-    <header>
-        <div class="profile-header">
-            <img src="profile.jpg" alt="Erfan Ramezani Moghadam" class="profile-pic">
-            <div class="header-text">
-                <h1>Erfan Ramezani Moghadam</h1>
-                <div class="gradient-line"></div>
-                <p class="tagline">Computer Engineering Student — University of Tehran</p>
-            </div>
+ 
+<main class="container">
+ 
+    <!-- Header -->
+    <header class="profile-header">
+        <img src="profile.jpg" alt="Erfan Ramezani Moghadam" class="profile-pic">
+        <div class="header-text">
+            <h1>Erfan Ramezani Moghadam</h1>
+            <div class="gradient-line"></div>
+            <p class="tagline">Backend Developer · Computer Engineering Student</p>
+            <p class="location"><i class="fas fa-location-dot"></i> Tehran, Iran</p>
         </div>
     </header>
-
-    <section class="card">
-        <h2>About <i class="fas fa-user"></i></h2>
+ 
+    <section>
+        <h2>About</h2>
         <p>
-            Computer Engineering student at the University of Tehran with a strong interest 
-            in technology, artificial intelligence, and software development. 
-            Passionate about learning new tools and building practical solutions through code.
+            Computer Engineering student at the University of Tehran, focused on backend development
+            with Python and FastAPI. I build RESTful APIs and database-driven applications using
+            PostgreSQL, SQLAlchemy, and Redis, with hands-on experience in caching, load testing,
+            and Docker. I'm interested in backend architecture, performance optimization, and
+            building scalable systems.
         </p>
     </section>
-
-    <section class="card">
-        <h2>Skills <i class="fas fa-code"></i></h2>
-        <div class="skills">
-            <span><i class="fab fa-python"></i> Python</span>
-            <span><i class="fab fa-html5"></i> HTML & CSS</span>
-            <span><i class="fas fa-cogs"></i> C++</span>
-            <span><i class="fab fa-git-alt"></i> Git</span> 
-        </div>
+ 
+    <section>
+        <h2>Experience</h2>
+        <article class="item">
+            <div class="item-head">
+                <h3>Backend Development Training Course</h3>
+                <span class="date">02/2026 – 05/2026</span>
+            </div>
+            <p class="meta">Basalam</p>
+            <ul>
+                <li>Studied backend development with Python, FastAPI, PostgreSQL, and SQL: RESTful APIs, CRUD, database integration, pagination, and search.</li>
+                <li>Implemented Redis caching to improve API performance and ran Locust load tests across different database sizes.</li>
+                <li>Used Git and GitHub for version control and project development.</li>
+            </ul>
+        </article>
     </section>
-
-    <section class="card">
-        <h2>Links <i class="fas fa-link"></i></h2>
+ 
+    <section>
+        <h2>Projects</h2>
+        <article class="item">
+            <div class="item-head">
+                <h3>Ticket Reservation System</h3>
+                <!-- TODO: replace with the direct link to the project's repository -->
+                <a class="item-link" href="https://github.com/erfanRmoghadam/Ticket-Reservation-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+            </div>
+            <p class="meta">FastAPI · PostgreSQL · SQLAlchemy · Redis · Docker Compose</p>
+            <ul>
+                <li>RESTful ticket reservation API with a layered architecture that separates the API, business logic, and data-access layers.</li>
+                <li>JWT authentication and role-based authorization for user, organizer, and admin roles.</li>
+                <li>Concurrency-safe seat reservations using PostgreSQL row-level locking and transactions to prevent double-booking.</li>
+                <li>Redis seat-map caching, database-level pagination, filtering, search, and sorting, plus centralized error handling and health checks.</li>
+            </ul>
+        </article>
+    </section>
+ 
+    <section>
+        <h2>Skills</h2>
+        <dl class="skills">
+            <div class="skill-row">
+                <dt><i class="fas fa-code"></i> Languages</dt>
+                <dd><span>Python</span><span>SQL</span><span>C++</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fas fa-server"></i> Frameworks &amp; APIs</dt>
+                <dd><span>FastAPI</span><span>Django</span><span>RESTful APIs</span><span>Swagger</span><span>Pydantic</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fas fa-lock"></i> Auth &amp; Security</dt>
+                <dd><span>JWT</span><span>RBAC</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fas fa-database"></i> Databases</dt>
+                <dd><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Redis</span><span>SQLAlchemy</span><span>Alembic</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fas fa-screwdriver-wrench"></i> Tools</dt>
+                <dd><span>Docker</span><span>Locust</span><span>Git</span><span>GitHub</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fab fa-html5"></i> Frontend</dt>
+                <dd><span>HTML</span><span>CSS</span></dd>
+            </div>
+            <div class="skill-row">
+                <dt><i class="fas fa-language"></i> Languages spoken</dt>
+                <dd><span>Persian (Native)</span><span>English (Advanced)</span></dd>
+            </div>
+        </dl>
+    </section>
+ 
+    <section>
+        <h2>Education</h2>
+        <article class="item">
+            <div class="item-head">
+                <h3>University of Tehran</h3>
+                <span class="date">2024 – Present</span>
+            </div>
+            <p class="meta">Bachelor of Engineering, Computer Engineering</p>
+        </article>
+    </section>
+ 
+    <section>
+        <h2>Contact</h2>
+        <ul class="contact">
+            <li><i class="fas fa-envelope"></i> <a href="mailto:erfanramezani47@gmail.com">erfanramezani47@gmail.com</a></li>
+            <li><i class="fas fa-university"></i> <a href="mailto:erfan.ramezani@ut.ac.ir">erfan.ramezani@ut.ac.ir</a></li>
+        </ul>
         <div class="links">
-            <a href="https://github.com/erfanRmoghadam" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-            <a href="https://www.linkedin.com/in/erfanrmoghadam" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/erfanRmoghadam" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/erfanrmoghadam" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
         </div>
     </section>
-
-    <section class="card">
-        <h2>Contact <i class="fas fa-envelope"></i></h2>
-        <p>
-            Personal: <i class="fas fa-envelope-open"></i> erfanramezani47@gmail.com <br> <br>
-            University: <i class="fas fa-university"></i> erfan.ramezani@ut.ac.ir
-        </p>
-    </section>
-
-</div>
-
+ 
+</main>
+ 
 </body>
 </html>
